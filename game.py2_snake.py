@@ -169,7 +169,7 @@ def draw_game():
 
     if not is_running:                      # if the game has ended, show a message
         canvas.create_text(
-            WIDTH // 2, HEIGHT // 2,
+            WIDTH // 2, HEIGHT // 880,
             text="GAME OVER", fill="white", font=("Arial", 24, "bold"),
         )
         canvas.create_text(
